@@ -1,6 +1,7 @@
 # REVUP for iOS Integration
-[![GitHub package.json version](https://img.shields.io/badge/iOS-1.2.0-blue)](../../releases)
+[![GitHub package.json version](https://img.shields.io/badge/iOS-1.2.3-blue)](../../releases)
 [![GitHub package.json version](https://img.shields.io/badge/Android-1.0.7-blue)](https://github.com/tnkfactory/REVUP-ANDROID-SDK)
+[![GitHub package.json version](https://img.shields.io/badge/Flutter-1.4.0-blue)](https://github.com/revup-tnk/REVUP-Flutter-Plugin)
 
 - 지원 환경 : **iOS 15.0 + / iPadOS 15.0 + / Xcode 26.2 +**
 <details>
@@ -34,9 +35,9 @@
 
 ## Contents
 #### [Installation](#installation-1)
-- [1. CocoaPods](#1-cocoapods)
-- [2. SPM(Swift Package Manager)](./docs/swift_package_manager.md)
-- [3. Manual Installation](./docs/Installation_manual.md)
+- [1. SPM(Swift Package Manager)](./docs/swift_package_manager.md)
+- [2. Manual Installation](./docs/Installation_manual.md)
+- [3. CocoaPods](#3-cocoapods)
 #### [Setup Xcode](#setup-xcode-1)
 - [1. info.plist 수정](#1-infoplist-수정)
 - [2. AppDelegate 추가](#2-appdelegate-추가)
@@ -55,7 +56,21 @@
 
 
 ## Installation
-### 1. CocoaPods
+
+### 1. SPM(Swift Package Manager)
+- [SPM 가이드](./docs/swift_package_manager.md) 참고
+<br/><br/><br/>
+
+### 2. Manual Installation
+- [xcframework 직접 추가 가이드](./docs/Installation_manual.md) 참고
+<br/><br/><br/>
+
+### 3. CocoaPods
+- 1.2.2 가 마지막 CocoaPods 배포임 (사유 : CocoaPods의 지원 종료)
+<details>
+<summary>상세 내용 보기</summary>
+<div markdown="1">  
+
 - CocoaPods는 Cocoa Projects의 Dependency를 관리할 수 있음
 
 #### A. CocoaPods Install
@@ -73,58 +88,51 @@ platform :ios, '15.0'
 use_frameworks!
 
 target '<Your Target Name>' do
-    pod 'REVUP', '1.2.0'
+    pod 'REVUP', '1.2.2'
 end
 ```
-<details>
-<summary>네트워크 개별 선택 추가 방법</summary>
-<div markdown="1">  
+<br/>
 
+##### 네트워크 개별 선택 추가 방법
 ```ruby
 # source 'https://github.com/CocoaPods/Specs.git' // 제한망 or install error시 추가
 platform :ios, '15.0'
 use_frameworks!
 
 target '<Your Target Name>' do
-    pod 'REVUP/LuckyEvent', '1.2.0'
-    pod 'REVUP/AdManager', '1.2.0'
-    pod 'REVUP/AdMob', '1.2.0'
-    pod 'REVUP/ChartBoost', '1.2.0'
-    pod 'REVUP/MobVista', '1.2.0'
-    pod 'REVUP/Pangle', '1.2.0'
-    pod 'REVUP/TnkPub', '1.2.0'
-    pod 'REVUP/Vungle', '1.2.0'
-    pod 'REVUP/MaxMediaAdManager', '1.2.0'
-    pod 'REVUP/MaxMediaAdMob', '1.2.0'
-    pod 'REVUP/MaxMediaBidMachine', '1.2.0'
-    pod 'REVUP/MaxMediaBigo', '1.2.0'
-    pod 'REVUP/MaxMediaChartBoost', '1.2.0'
-    pod 'REVUP/MaxMediaDTExchange', '1.2.0'
-    pod 'REVUP/MaxMediaFan', '1.2.0'
-    pod 'REVUP/MaxMediaInMobi', '1.2.0'
-    pod 'REVUP/MaxMediaIronSource', '1.2.0'
-    pod 'REVUP/MaxMediaLine', '1.2.0'
-    pod 'REVUP/MaxMediaMobVista', '1.2.0'
-    pod 'REVUP/MaxMediaMoloco', '1.2.0'
-    pod 'REVUP/MaxMediaOgury', '1.2.0'
-    pod 'REVUP/MaxMediaPangle', '1.2.0'
-    pod 'REVUP/MaxMediaPubMatic', '1.2.0'
-    pod 'REVUP/MaxMediaUnityAds', '1.2.0'
-    pod 'REVUP/MaxMediaVungle', '1.2.0'
+    pod 'REVUP/LuckyEvent', '1.2.2'
+    pod 'REVUP/AdManager', '1.2.2'
+    pod 'REVUP/AdMob', '1.2.2'
+    pod 'REVUP/ChartBoost', '1.2.2'
+    pod 'REVUP/MobVista', '1.2.2'
+    pod 'REVUP/Pangle', '1.2.2'
+    pod 'REVUP/TnkPub', '1.2.2'
+    pod 'REVUP/Vungle', '1.2.2'
+    pod 'REVUP/MaxMediaAdManager', '1.2.2'
+    pod 'REVUP/MaxMediaAdMob', '1.2.2'
+    pod 'REVUP/MaxMediaBidMachine', '1.2.2'
+    pod 'REVUP/MaxMediaBigo', '1.2.2'
+    pod 'REVUP/MaxMediaChartBoost', '1.2.2'
+    pod 'REVUP/MaxMediaDTExchange', '1.2.2'
+    pod 'REVUP/MaxMediaFan', '1.2.2'
+    pod 'REVUP/MaxMediaInMobi', '1.2.2'
+    pod 'REVUP/MaxMediaIronSource', '1.2.2'
+    pod 'REVUP/MaxMediaLine', '1.2.2'
+    pod 'REVUP/MaxMediaMobVista', '1.2.2'
+    pod 'REVUP/MaxMediaMoloco', '1.2.2'
+    pod 'REVUP/MaxMediaOgury', '1.2.2'
+    pod 'REVUP/MaxMediaPangle', '1.2.2'
+    pod 'REVUP/MaxMediaPubMatic', '1.2.2'
+    pod 'REVUP/MaxMediaUnityAds', '1.2.2'
+    pod 'REVUP/MaxMediaVungle', '1.2.2'
 end
 ```
-
-</div>
-</details>
-
+<br/>
 - Version이 상이할 경우 Initialize시 Log를 통해 확인 가능<br/>
 
 ![AdapterChecked](https://github.com/user-attachments/assets/a9530953-9cca-4eed-9ff9-efc12eacaec9)
 <br/>
-<details>
-<summary>Xcode 27 이상 추가 설치 방법</summary>
-<div markdown="1">  
-
+##### Xcode 27 이상 추가 설치 방법
 - Podfile 파일 가장 끝에 추가 후 pod install 실행
 ```ruby
 post_install do |installer|
@@ -135,9 +143,6 @@ post_install do |installer|
   end
 end
 ```
-
-</div>
-</details>
 <br/>
 
 #### C. Pod Install
@@ -148,12 +153,8 @@ pod install --repo-update
 - Xcode Project에 포함시키기 위해서 Xcode 재실행
 <br/><br/><br/>
 
-### 2. SPM(Swift Package Manager)
-- [SPM 가이드](./docs/swift_package_manager.md) 참고
-<br/><br/><br/>
-
-### 3. Manual Installation
-- [xcframework 직접 추가 가이드](./docs/Installation_manual.md) 참고
+</div>
+</details>
 <br/><br/><br/><br/>
 
 ## Setup Xcode
