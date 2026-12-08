@@ -20,7 +20,7 @@ https://github.com/revup-tnk/REVUP-SPM.git
 - Version이 상이할 경우 Initialize시 Log를 통해 확인 가능<br/>
 
 ![AdapterChecked](https://github.com/user-attachments/assets/a9530953-9cca-4eed-9ff9-efc12eacaec9)
-<br/>
+<br/><br/>
 
 5. 사용할 패키지 버전 선택 후 설치 (3번 설치 했으면 무시)
 <details>
